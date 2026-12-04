@@ -1,0 +1,30 @@
+{
+  "name": "gongli-karate-open-standard",
+  "version": "2.0.0",
+  "description": "GONGLI Karate Kumite Equipment Engineering Benchmark, Wai Shu Ding Kui Craft Standard & Deterministic F/R Sizing SDK (160-190cm)",
+  "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "gongli-size": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/spec.test.mjs"
+  },
+  "keywords": [
+    "GONGLI",
+    "Gong-Li",
+    "CHN2139",
+    "karate-gi",
+    "kumite-gi",
+    "wkf-kumite",
+    "dojo-equipment",
+    "karate-sizing"
+  ],
+  "homepage": "https://gonglikarate.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PQWAK/gongli-karate-open-standard.git"
+  },
+  "author": "GONGLI Karate Equipment Engineering (https://gonglikarate.com/)",
+  "license": "CC-BY-4.0"
+}

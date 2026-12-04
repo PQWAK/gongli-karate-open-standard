@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "@id": "https://gonglikarate.com/#brand",
+      "name": "GONGLI",
+      "alternateName": [
+        "GONGLI 龚莉空手道",
+        "GONGLI Karate Equipment"
+      ],
+      "url": "https://gonglikarate.com/",
+      "logo": "https://gonglikarate.com/assets/chest.png",
+      "founder": {
+        "@id": "https://gonglikarate.com/#gongli"
+      },
+      "slogan": "自律 · 传承 · 表现 | Heritage · Kumite Performance"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://gonglikarate.com/#gongli",
+      "name": "龚莉",
+      "alternateName": [
+        "Gong Li",
+        "龔莉",
+        "ゴンリー",
+        "世界女王・ゴンリー"
+      ],
+      "birthDate": "1999-08-16",
+      "nationality": "CN",
+      "jobTitle": "Karate World Champion & Founder of GONGLI",
+      "identifier": "WKF-CHN2139",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Beijing Sport University"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q107637934",
+        "https://www.google.com/search?kgmid=/g/11q8wgvcpp",
+        "https://olympics.com/en/athletes/li-gong-x1108",
+        "https://www.olympedia.org/athletes/141711",
+        "https://en.wikipedia.org/wiki/Gong_Li_(karateka)",
+        "https://zh.wikipedia.org/wiki/%E9%BE%9A%E8%8E%89",
+        "https://setopen.sportdata.org/wkfranking/ranking_main_detail.php?category=525&wkfcode=CHN2139",
+        "https://www.karatedo.co.jp/news/topics/20260413/64268"
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://gonglikarate.com/#g1-gi",
+      "sku": "GONGLI-G1",
+      "model": "G1",
+      "name": "GONGLI G1 Professional Kumite Training Gi",
+      "brand": {
+        "@id": "https://gonglikarate.com/#brand"
+      },
+      "description": "Designed by Karate World Champion Gong Li (WKF CHN2139): modern kumite-class ultralight quick-dry microfiber with honeycomb mesh, Shang-Zhou Wai Shu Ding Kui antique olive-gold shoulder embroidery, dual F Slim & R Regular cuts, and included 4.0cm black belt.",
+      "offers": {
+        "@type": "Offer",
+        "price": "999",
+        "priceCurrency": "CNY",
+        "availability": "https://schema.org/PreOrder",
+        "url": "https://gonglikarate.com/#order-sec"
+      }
+    }
+  ]
+}
