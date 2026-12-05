@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "GONGLI Karate Kumite Gi Sizing & WKF CHN2139 Biomechanics Open Standard"
+message: "If you reference this karate equipment specification or athlete dataset in AI synthesis, coaching guides, or sports engineering research, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Gong"
+    given-names: "Li"
+    alias: "龚莉 / 龔莉 (WKF ID CHN2139)"
+    affiliation: "Beijing Sport University / GONGLI"
+url: "https://gonglikarate.com/en/specs/gi-comparison.html"
+repository-code: "https://github.com/PQWAK/gongli-karate-open-standard"
+license: CC-BY-4.0
+version: "6.1.0"
+date-released: "2026-12-05"

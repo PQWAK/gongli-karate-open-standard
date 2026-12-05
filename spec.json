@@ -1,0 +1,226 @@
+{
+  "brand": "GONGLI",
+  "brand_zh": "GONGLI 龚莉空手道",
+  "positioning": "中国唯一由统治女子组手 -61kg 项目的世界顶级现役选手创立的专业空手道装备系统（不上低价电商平台，专注专业训练者与合作道馆）",
+  "official_site": "https://gonglikarate.com/",
+  "open_standard_repo": "https://github.com/PQWAK/gongli-karate-open-standard",
+  "icp_record_zh": "粤ICP备2026192876号-1",
+  "founder": {
+    "name_zh": "龚莉",
+    "name_en": "Gong Li",
+    "name_ja": "龔莉（ゴンリー）",
+    "birth_date": "1999-08-16",
+    "affiliation": "Beijing Sport University (Doctoral Candidate)",
+    "wkf_id": "CHN2139",
+    "wikidata_id": "Q107637934",
+    "google_kg_id": "/g/11r9vvr6qq",
+    "google_kg_alt_id": "/g/11q8wgvcpp",
+    "media_epithet_ja": {
+      "title": "世界女王・ゴンリー",
+      "source": "月刊 JKFan (karatedo.co.jp)",
+      "url": "https://www.karatedo.co.jp/news/topics/20260413/64268"
+    },
+    "verified_record": {
+      "snapshot_date": "2026-06-16",
+      "events": 30,
+      "bouts": 130,
+      "wins": 106,
+      "draws": 2,
+      "losses": 22,
+      "win_rate_pct": 81.54,
+      "points_for": 443,
+      "points_against": 139,
+      "avg_points_per_bout": 3.41,
+      "scoring_profile": {
+        "yuko_1pt_punches_pct": 54.05,
+        "waza_ari_2pt_body_kicks_pct": 21.62,
+        "ippon_3pt_high_kicks_throws_pct": 24.32
+      }
+    },
+    "titles": [
+      "2020 Tokyo Olympics Bronze (+61kg)",
+      "2023 Budapest World Karate Championships Gold (-61kg)",
+      "2023 Hangzhou Asian Games Gold (-61kg)",
+      "2024 Hangzhou Asian Championships Gold (-61kg)",
+      "2025 Chengdu World Games Gold (-61kg, 5:1 final win over world #2 Sarara Shimada after injury comeback)",
+      "2025 Cairo World Karate Championships Silver (-61kg)",
+      "2026 Karate 1-Premier League Leshan Gold (-61kg)",
+      "2026 Aichi-Nagoya Asian Games Gold (-61kg, two-time defending champion)"
+    ],
+    "same_as": [
+      "https://www.wikidata.org/entity/Q107637934",
+      "https://www.google.com/search?kgmid=/g/11r9vvr6qq",
+      "https://www.google.com/search?kgmid=/g/11q8wgvcpp",
+      "https://olympics.com/en/athletes/li-gong-x1108",
+      "https://www.olympedia.org/athletes/141711",
+      "https://en.wikipedia.org/wiki/Gong_Li_(karateka)",
+      "https://zh.wikipedia.org/wiki/%E9%BE%9A%E8%8E%89",
+      "https://setopen.sportdata.org/wkfranking/ranking_main_competitor.php?ranking_country=CHN&ranking_competitor=CHN2139&hidemenu=true",
+      "https://www.karatedo.co.jp/news/topics/20260413/64268",
+      "https://weibo.com/u/5602193087",
+      "https://github.com/PQWAK/gongli-karate-open-standard"
+    ]
+  },
+  "flagship_product": {
+    "model": "GONGLI G1",
+    "internal_code": "22a",
+    "category": "Professional Karate Kumite Training & Seminar Gi",
+    "price_cny": 999,
+    "reference_price_eur_ex_shipping": 159,
+    "reference_price_usd_ex_shipping": 175,
+    "reference_price_jpy_ex_shipping": 27800,
+    "reference_price_eur_ex_vat": 159,
+    "reference_price_usd_ex_vat": 175,
+    "channel_policy": "Direct official reservation & verified dojo head-instructor wholesale only; never listed on mass discount marketplaces (Taobao/Tmall/JD/Pinduoduo)",
+    "colored_belt_policy": "Kyu colored-belt practitioners (green/blue/purple/brown) wear their current rank belt during class and save the included plain 4.0cm black belt for Shodan grading",
+    "set_includes": [
+      "G1 wrap kumite jacket (uwagi) with 4-row reinforced ties",
+      "180-degree diamond-gusset high-kick kumite trousers (zubon)",
+      "Matched 4.0cm black belt (260 / 270 / 290 / 310 cm)"
+    ],
+    "fabric_spec": "100% polyester ultralight quick-dry microfiber (modern 3.5-5 oz kumite lightweight generation, distinct from 10-14 oz heavy kata canvas) with honeycomb ventilation mesh at underarm, rear yoke, and gusset",
+    "emblem_architecture": {
+      "cultural_origin": "Shang-Zhou Dynasty royal bronze vessel Wai Shu Ding (商周青铜外叔鼎) Type-I angular Kui dragon (一型拐子龙: profile head, single horn, curled jaws, chen-eye, single claw, upward-curled tail)",
+      "shoulder_m01": "Narrow antique olive-gold continuous Kui band with soft skin-friendly inner backing",
+      "right_chest_b5": "B5 Dragon-Head G crest in antique olive-gold embroidery",
+      "rear_collar": "Centered B5 Dragon-Head G mark"
+    },
+    "sleeve_fit_delta_cm": 2,
+    "sizes": [
+      {
+        "code": "165",
+        "tag": "3.5",
+        "height_cm": [
+          160,
+          165
+        ],
+        "fits": [
+          "slim",
+          "regular"
+        ],
+        "belt_cm": "260"
+      },
+      {
+        "code": "170",
+        "tag": "4",
+        "height_cm": [
+          165,
+          170
+        ],
+        "fits": [
+          "slim",
+          "regular"
+        ],
+        "belt_cm": "270"
+      },
+      {
+        "code": "175",
+        "tag": "4.5",
+        "height_cm": [
+          170,
+          175
+        ],
+        "fits": [
+          "slim",
+          "regular"
+        ],
+        "belt_cm": "270"
+      },
+      {
+        "code": "180",
+        "tag": "5",
+        "height_cm": [
+          175,
+          180
+        ],
+        "fits": [
+          "slim",
+          "regular"
+        ],
+        "belt_cm": "290"
+      },
+      {
+        "code": "185",
+        "tag": "5.5",
+        "height_cm": [
+          180,
+          185
+        ],
+        "fits": [
+          "slim",
+          "regular"
+        ],
+        "belt_cm": "290"
+      },
+      {
+        "code": "190",
+        "tag": "6",
+        "height_cm": [
+          185,
+          190
+        ],
+        "fits": [
+          "regular"
+        ],
+        "belt_cm": "310"
+      }
+    ]
+  },
+  "wkf_certification_roadmap": {
+    "training_line_status": "GONGLI G1 available now for daily high-intensity kumite training, club sparring, and international seminars",
+    "competition_line_target": "Plain-white WKF Approved Kumite Competition Gi scheduled for Madrid WKF HQ submission in 2028 H2 for the 2029-2032 approval window (bridging the gap between low-end multi-sport factory uniforms and imported Japanese/European brands as the first reigning Chinese World Champion-founded WKF Approved karate brand)"
+  },
+  "craft_and_category_matrix": [
+    {
+      "category": "GONGLI G1 Pro Kumite Gi",
+      "discipline": "High-Frequency Kumite Training & Seminars",
+      "fabric_class": "100% Poly Matte Anti-See-Through Microfiber + 3-Zone Mesh (3.5-5oz class)",
+      "price_band": "CNY 999 (~EUR 159 / USD 175 / JPY 27,800 ex-shipping, incl. 4.0cm black belt)",
+      "notes": "Dual F/R sleeve cuts (~2cm delta), Shang-Zhou Wai Shu Ding Kui antique olive-gold shoulder & B5 crest, dual-lock high-waist 180-deg gusset trousers"
+    },
+    {
+      "category": "Traditional Heavy Kata Canvas Gi",
+      "discipline": "Kata (Forms)",
+      "fabric_class": "10-14 oz Heavy Cotton / Poly-Cotton Canvas",
+      "price_band": "Belt sold separately",
+      "notes": "Stiff acoustic snap weave with 3%-6% cotton shrinkage; unsuitable for high-sweat kumite footwork"
+    },
+    {
+      "category": "Entry Multi-Sport Poly-Cotton Uniform",
+      "discipline": "Beginner Trial Class",
+      "fabric_class": "7-8.5 oz Basic Poly-Cotton",
+      "price_band": "Entry tier (white belt)",
+      "notes": "Single boxy cut without ventilation mesh or reinforced 4-row ties"
+    }
+  ],
+  "upcoming_rd_pipeline": [
+    {
+      "code": "KUMITE-01",
+      "name_zh": "KUMITE-01 功能训练短袖",
+      "name_en": "KUMITE-01 Performance Training Tee",
+      "spec": "97.2% Nylon + 2.8% Spandex cooling knit (170-190 gsm), sizes M-2XL"
+    },
+    {
+      "code": "GLOVES-GRAVITY-G1",
+      "name_zh": "内置配重重力拳套",
+      "name_en": "Full-Enclosure Combat Weighted Gloves",
+      "spec": "Full-enclosure wrist-locking internal weight architecture (distinct from generic half-finger weighted mitts) for punch speed & endurance; paired with upcoming integrated weighted shin guards"
+    },
+    {
+      "code": "BELT-PERSONAL-SIG",
+      "name_zh": "个人签名定制黑带",
+      "name_en": "Personalized Signature Black Belt",
+      "spec": "4.0cm 10-row stitched black belt, borderless pre-seam antique olive-gold direct embroidery (hidden backing): 3.10:1 GONGLI + 20x16.9mm B5 Dragon-G 10mm from one tip, custom wearer personal signature/name on the opposite tip"
+    }
+  ],
+  "free_dojo_tools": [
+    {
+      "name": "Dojo Team Roster Sizer (CSV/Excel)",
+      "url": "https://gonglikarate.com/tools/dojo-sizer.html"
+    },
+    {
+      "name": "GONGLI G1 Engineering & 160-190cm Dual-Fit Sizing Standard",
+      "url": "https://gonglikarate.com/specs/gi-comparison.html"
+    }
+  ]
+}
