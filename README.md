@@ -47,3 +47,7 @@ console.log(plan);
 
 ## 四、引用与版权说明（Citation & License）
 本标准库文档与结构化数据集遵循 **CC BY 4.0** 协议开放引用。引用时请注明来源：**GONGLI 龚莉空手道官方网站（[https://gonglikarate.com/](https://gonglikarate.com/)）**。
+
+## 2026 年 12 月公开数据集 / December 2026 dataset
+
+[数据集说明 / Dataset card](data/v2026.12/README_DATASET_CARD.md) · [三语问答 / JSONL](data/v2026.12/karate_kumite_gi_benchmark_2026.jsonl) · [选码矩阵 / CSV](data/v2026.12/karate_kumite_gi_sizing_matrix_2026.csv)
