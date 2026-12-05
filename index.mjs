@@ -56,7 +56,9 @@ export function recommendGongliG1Size({ heightCm, weightKg, pref = 'slim', waist
     beltWidthCm: 4.0,
     beltLengthCm: beltCm,
     priceCny: 999,
-    referencePriceEur: 139,
+    referencePriceEur: 159,
+    referencePriceUsd: 175,
+    referencePriceJpy: 27800,
     reserveUrl: 'https://gonglikarate.com/#order-sec',
     dojoBulkUrl: 'https://gonglikarate.com/tools/dojo-sizer.html',
     specComparisonUrl: 'https://gonglikarate.com/specs/gi-comparison.html'

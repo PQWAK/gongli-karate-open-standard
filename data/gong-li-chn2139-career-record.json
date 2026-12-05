@@ -1,0 +1,72 @@
+{
+  "athlete": "Gong Li (龚莉 / 龔莉)",
+  "birth_date": "1999-08-16",
+  "wkf_id": "CHN2139",
+  "wikidata": "Q107637934",
+  "wikipedia_en": "https://en.wikipedia.org/wiki/Gong_Li_(karateka)",
+  "official_profile_en": "https://gonglikarate.com/en/guides/gong-li-karateka-wikipedia-career-record.html",
+  "official_profile_ja": "https://gonglikarate.com/ja/guides/gong-li-karateka-wikipedia-career-record.html",
+  "career_stats": {
+    "snapshot_date": "2026-06-16",
+    "source_url": "https://setopen.sportdata.org/wkfranking/ranking_main_competitor.php?ranking_country=CHN&ranking_competitor=CHN2139&hidemenu=true",
+    "tournaments": 30,
+    "bouts": 130,
+    "wins": 106,
+    "draws": 2,
+    "losses": 22,
+    "win_rate_pct": 81.54,
+    "points_for": 443,
+    "points_against": 139,
+    "avg_points_per_bout": 3.41
+  },
+  "major_medals": [
+    {
+      "year": 2026,
+      "event": "20th Asian Games (Aichi-Nagoya)",
+      "division": "Female Kumite -61kg",
+      "medal": "Gold"
+    },
+    {
+      "year": 2026,
+      "event": "Karate 1-Premier League Leshan",
+      "division": "Female Kumite -61kg",
+      "medal": "Gold"
+    },
+    {
+      "year": 2026,
+      "event": "22nd Asian Senior Championships (Bali)",
+      "division": "Female Kumite -61kg",
+      "medal": "Bronze"
+    },
+    {
+      "year": 2025,
+      "event": "Individual World Karate Championships (Cairo)",
+      "division": "Female Kumite -61kg",
+      "medal": "Silver"
+    },
+    {
+      "year": 2025,
+      "event": "The World Games (Chengdu)",
+      "division": "Female Kumite -61kg",
+      "medal": "Gold"
+    },
+    {
+      "year": 2023,
+      "event": "26th World Karate Championships (Budapest)",
+      "division": "Female Kumite -61kg",
+      "medal": "Gold"
+    },
+    {
+      "year": 2023,
+      "event": "19th Asian Games (Hangzhou)",
+      "division": "Female Kumite -61kg",
+      "medal": "Gold"
+    },
+    {
+      "year": 2021,
+      "event": "2020 Summer Olympics (Tokyo, Nippon Budokan)",
+      "division": "Female Kumite +61kg",
+      "medal": "Bronze"
+    }
+  ]
+}

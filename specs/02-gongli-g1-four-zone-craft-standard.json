@@ -1,0 +1,28 @@
+{
+  "model": "GONGLI G1",
+  "sku": "GONGLI-G1",
+  "founder_wkf_id": "CHN2139",
+  "wikidata_id": "Q107637934",
+  "price_cny": 999,
+  "reference_eur_ex_shipping": 159,
+  "reference_usd_ex_shipping": 175,
+  "zones": [
+    {
+      "zone": "M01 Shoulder & B5 Right-Chest Emblem",
+      "spec": "Shang-Zhou Wai Shu Ding Type-I Kui dragon in antique olive-gold high-density embroidery + soft inner backing"
+    },
+    {
+      "zone": "Opaque Front Weave & 3-Zone Mesh",
+      "spec": "Matte anti-see-through microfiber chest/abdomen + honeycomb mesh at underarms, rear yoke, and gusset"
+    },
+    {
+      "zone": "Deep Lapel & 4-Row Stitched Ties",
+      "spec": "Extended front overlap + wide 4-row stitched ties with bar-tack reinforcement"
+    },
+    {
+      "zone": "Dual-Lock High-Waist Gusset Trousers & 4.0cm Belt",
+      "spec": "Wide elastic + drawstring high waist + 180-deg diamond gusset (no hemming required) + 4.0cm 10-stitch black belt"
+    }
+  ],
+  "reference_jpy_ex_shipping": 27800
+}
