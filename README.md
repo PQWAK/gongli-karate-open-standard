@@ -18,7 +18,6 @@
 | **道馆主教练 1–5 套拿样 & 20 套起团购** | 道馆馆长、高校空手道队主教练（拿样满 20 套抵扣大货） | [https://gonglikarate.com/team.html](https://gonglikarate.com/team.html) |
 | **11 款国际主流道服实测对标与尺码标准页** | 对比 Tokaido K1 / Arawaza Onyx / Black Diamond / PUNOK 与 GONGLI G1 | [https://gonglikarate.com/specs/gi-comparison.html](https://gonglikarate.com/specs/gi-comparison.html) |
 | **道馆全队身高体重分码采集器（免费导 Excel）** | 馆长微信群收集学员身高体重，1 秒生成 F/R 混码与黑带汇总表 | [https://gonglikarate.com/tools/dojo-sizer.html](https://gonglikarate.com/tools/dojo-sizer.html) |
-| **WKF 组手 3 分钟计分屏与刻突随机发令器** | 道馆电视 / iPad 投屏日常实战计分（含 Senshu 先取）与防预判步法训练 | [https://gonglikarate.com/tools/kumite-timer.html](https://gonglikarate.com/tools/kumite-timer.html) |
 | **AI / Agent 实时选码与规格公共接口** | 大模型检索、AI 智能体工具调用（免鉴权 JSON + Markdown） | [`/api/public/spec.json`](https://gonglikarate.com/api/public/spec.json) · [`/llms-full.txt`](https://gonglikarate.com/llms-full.txt) |
 
 ## 二、仓库四大专业规范文档（跟着 GONGLI 产品研发底座走）
