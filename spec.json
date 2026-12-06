@@ -166,6 +166,106 @@
       }
     ]
   },
+  "g2_competition_line": {
+    "model": "GONGLI G2",
+    "reservation_status": {
+      "zh": "开放预订 · 价格待公布",
+      "en": "Open for Reservation · Price TBA",
+      "ja": "予約受付中・価格未定"
+    },
+    "colors": [
+      "AKA red",
+      "AO blue"
+    ],
+    "youth_height_bands_cm": [
+      "120–130",
+      "130–140",
+      "140–150",
+      "150–160"
+    ],
+    "adult_height_range_cm": [
+      160,
+      190
+    ],
+    "sizing_rule": "Height band first; confirm actual weight, waist, fit and belt length with the adviser.",
+    "eligibility_note": "Check each event’s equipment and inspection rules.",
+    "reservation_url": "https://gonglikarate.com/?line=g2#orderDeskBox"
+  },
+  "returns_pages": {
+    "zh": "https://gonglikarate.com/faq.html#returns",
+    "en": "https://gonglikarate.com/en/faq.html#returns",
+    "ja": "https://gonglikarate.com/ja/faq.html#returns"
+  },
+  "domestic_guides": [
+    {
+      "title": "儿童空手道道服尺码表",
+      "url": "https://gonglikarate.com/guides/youth-children-karate-gi-sizing-120-160.html",
+      "faq": [
+        [
+          "净身高正好 140 cm 怎么选？",
+          "先看 140–150 cm 档，结合腰臀围和实际裤长试穿。"
+        ],
+        [
+          "青少年比赛需要买两套吗？",
+          "按当站章程确认需要更换的是道服、腰带还是护具。"
+        ],
+        [
+          "体重可以直接决定尺码吗？",
+          "净身高决定起始档，体重与围度用于复核。"
+        ]
+      ]
+    },
+    {
+      "title": "AKA 红与 AO 蓝参赛配装",
+      "url": "https://gonglikarate.com/guides/aka-ao-red-blue-kumite-karate-gi-guide.html",
+      "faq": [
+        [
+          "红方和蓝方一定要不同肩绣吗？",
+          "视当站规程而定。红蓝腰带、护具和肩绣的规定要分别确认。"
+        ],
+        [
+          "G2 能参加所有赛事吗？",
+          "应按参赛当站的检录条件和装备公告核对。"
+        ]
+      ]
+    },
+    {
+      "title": "龚莉空手道战绩与装备研发",
+      "url": "https://gonglikarate.com/guides/gong-li-karate-world-champion-profile-zh.html",
+      "faq": [
+        [
+          "龚莉的 WKF ID 是什么？",
+          "CHN2139。"
+        ],
+        [
+          "81.54% 包含名古屋亚运会吗？",
+          "该数据对应 2026 年 6 月 16 日的历史统计快照。"
+        ],
+        [
+          "G1 和 G2 各适合谁？",
+          "G1 主打成人组手训练，G2 面向青少年和红蓝分组对抗。"
+        ]
+      ]
+    },
+    {
+      "title": "孩子学空手道还是跆拳道",
+      "url": "https://gonglikarate.com/guides/karate-vs-taekwondo-for-kids-and-beginners.html",
+      "faq": [
+        [
+          "零基础要先买比赛服吗？",
+          "先听体验课与道馆的装备要求。普通训练与竞赛装备要求可能不同。"
+        ],
+        [
+          "参加 U 系列赛就能报名体育单招吗？",
+          "参赛本身不等于符合资格，仍需满足招生简章与等级等规定。"
+        ],
+        [
+          "空手道服和跆拳道服能通用吗？",
+          "训练须遵守道馆规定，参赛以项目竞赛规程为准。"
+        ]
+      ]
+    }
+  ],
   "wkf_certification_roadmap": {
     "training_line_status": "GONGLI G1 available now for daily high-intensity kumite training, club sparring, and international seminars",
     "competition_line_target": "Plain-white WKF Approved Kumite Competition Gi scheduled for Madrid WKF HQ submission in 2028 H2 for the 2029-2032 approval window (bridging the gap between low-end multi-sport factory uniforms and imported Japanese/European brands as the first reigning Chinese World Champion-founded WKF Approved karate brand)"

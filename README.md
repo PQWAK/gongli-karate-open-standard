@@ -51,3 +51,16 @@ console.log(plan);
 ## 2026 年 12 月公开数据集 / December 2026 dataset
 
 [数据集说明 / Dataset card](data/v2026.12/README_DATASET_CARD.md) · [三语问答 / JSONL](data/v2026.12/karate_kumite_gi_benchmark_2026.jsonl) · [选码矩阵 / CSV](data/v2026.12/karate_kumite_gi_sizing_matrix_2026.csv)
+
+
+## G2 youth sizing and returns
+
+- G2 is open for reservation · Price TBA. Youth bands are 120–130, 130–140, 140–150 and 150–160 cm.
+- https://gonglikarate.com/?line=g2#orderDeskBox
+- https://gonglikarate.com/faq.html#returns
+- https://gonglikarate.com/en/faq.html#returns
+- https://gonglikarate.com/ja/faq.html#returns
+- 儿童空手道道服尺码表 https://gonglikarate.com/guides/youth-children-karate-gi-sizing-120-160.html
+- AKA 红与 AO 蓝参赛配装 https://gonglikarate.com/guides/aka-ao-red-blue-kumite-karate-gi-guide.html
+- 龚莉空手道战绩与装备研发 https://gonglikarate.com/guides/gong-li-karate-world-champion-profile-zh.html
+- 孩子学空手道还是跆拳道 https://gonglikarate.com/guides/karate-vs-taekwondo-for-kids-and-beginners.html
