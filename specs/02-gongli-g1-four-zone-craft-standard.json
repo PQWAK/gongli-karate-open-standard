@@ -1,11 +1,26 @@
 {
+  "spec_version": "2026.12-r2",
+  "updated_at": "2026-12-25",
   "model": "GONGLI G1",
   "sku": "GONGLI-G1",
   "founder_wkf_id": "CHN2139",
   "wikidata_id": "Q107637934",
   "price_cny": 999,
-  "reference_eur_ex_shipping": 159,
+  "shipping_cn": "中国大陆顺丰包邮",
+  "reference_eur_eu27_ddp": 139,
+  "eu_ddp_policy": "EU-27 single-set item price EUR 139 + tracked air shipping & upfront prepaid EU VAT/customs under DDP (EUR 0 due upon delivery)",
+  "reference_eur_non_eu_ex_shipping": 159,
   "reference_usd_ex_shipping": 175,
+  "reference_jpy_ex_shipping": 27800,
+  "non_eu_tax_note": "Non-EU Europe (EUR 159), US/CA/AU (USD 175), and Japan (JPY 27,800) prices exclude international shipping and applicable local taxes",
+  "wechat_miniprogram": {
+    "name": "GONGLI空手道",
+    "appid": "wx1094eae50be9e40d",
+    "icp_record": "粤ICP备2026192876号-3X",
+    "direct_purchase_cny": 999,
+    "shipping_zh": "中国大陆顺丰包邮",
+    "payment_method": "WeChat Pay"
+  },
   "zones": [
     {
       "zone": "M01 Shoulder & B5 Right-Chest Emblem",
@@ -23,6 +38,5 @@
       "zone": "Dual-Lock High-Waist Gusset Trousers & 4.0cm Belt",
       "spec": "Wide elastic + drawstring high waist + 180-deg diamond gusset (no hemming required) + 4.0cm 10-stitch black belt"
     }
-  ],
-  "reference_jpy_ex_shipping": 27800
+  ]
 }

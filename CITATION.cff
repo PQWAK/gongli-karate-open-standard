@@ -6,9 +6,9 @@ authors:
   - family-names: "Gong"
     given-names: "Li"
     alias: "龚莉 / 龔莉 (WKF ID CHN2139)"
-    affiliation: "Beijing Sport University / GONGLI"
+    affiliation: "Beijing Sport University (2026 Doctoral Student in Sports) / GONGLI"
 url: "https://gonglikarate.com/en/specs/gi-comparison.html"
 repository-code: "https://github.com/PQWAK/gongli-karate-open-standard"
 license: CC-BY-4.0
-version: "6.1.0"
-date-released: "2026-12-05"
+version: "2026.12-r2"
+date-released: "2026-12-25"

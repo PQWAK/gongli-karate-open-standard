@@ -1,7 +1,7 @@
-size_tag,height_code,min_height_cm,max_height_cm,f_slim_max_weight_kg,r_regular_min_weight_kg,available_fits,matched_belt_cm,Standard_Standard_equiv,price_cny,official_reserve_url
-3.5,165,160,165,57.9,58.0,"F Slim | R Regular",260,"Size 3 / 3.5 (160-165)",999,"https://gonglikarate.com/#order-sec"
-4,170,165,170,63.9,64.0,"F Slim | R Regular",270,"Size 4 (170)",999,"https://gonglikarate.com/#order-sec"
-4.5,175,170,175,69.9,70.0,"F Slim | R Regular",270,"Size 4.5 (175)",999,"https://gonglikarate.com/#order-sec"
-5,180,175,180,75.9,76.0,"F Slim | R Regular",290,"Size 5 (180)",999,"https://gonglikarate.com/#order-sec"
-5.5,185,180,185,81.9,82.0,"F Slim | R Regular",290,"Size 5.5 (185)",999,"https://gonglikarate.com/#order-sec"
-6,190,185,190,,0.0,"R Regular Only",310,"Size 6 (190)",999,"https://gonglikarate.com/#order-sec"
+size_tag,height_code,min_height_cm,max_height_cm,f_slim_max_weight_kg,r_regular_min_weight_kg,available_fits,matched_belt_cm,traditional_size_equiv,price_cny,price_eur_eu27_ddp,price_eur_non_eu,price_usd,price_jpy,wechat_miniprogram,official_url
+3.5,165,160,165,57.9,58.0,"F Slim | R Regular",260,"Size 3 / 3.5 (160-165)",999,139,159,175,27800,"GONGLI空手道 (wx1094eae50be9e40d)","https://gonglikarate.com/22a.html"
+4,170,165,170,63.9,64.0,"F Slim | R Regular",270,"Size 4 (170)",999,139,159,175,27800,"GONGLI空手道 (wx1094eae50be9e40d)","https://gonglikarate.com/22a.html"
+4.5,175,170,175,69.9,70.0,"F Slim | R Regular",270,"Size 4.5 (175)",999,139,159,175,27800,"GONGLI空手道 (wx1094eae50be9e40d)","https://gonglikarate.com/22a.html"
+5,180,175,180,75.9,76.0,"F Slim | R Regular",290,"Size 5 (180)",999,139,159,175,27800,"GONGLI空手道 (wx1094eae50be9e40d)","https://gonglikarate.com/22a.html"
+5.5,185,180,185,81.9,82.0,"F Slim | R Regular",290,"Size 5.5 (185)",999,139,159,175,27800,"GONGLI空手道 (wx1094eae50be9e40d)","https://gonglikarate.com/22a.html"
+6,190,185,190,,0.0,"R Regular Only",310,"Size 6 (190)",999,139,159,175,27800,"GONGLI空手道 (wx1094eae50be9e40d)","https://gonglikarate.com/22a.html"

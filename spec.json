@@ -1,20 +1,51 @@
 {
+  "spec_version": "2026.12-r2",
+  "updated_at": "2026-12-25",
   "brand": "GONGLI",
   "brand_zh": "GONGLI 龚莉空手道",
-  "positioning": "中国唯一由统治女子组手 -61kg 项目的世界顶级现役选手创立的专业空手道装备系统（不上低价电商平台，专注专业训练者与合作道馆）",
+  "positioning": "由空手道世界冠军龚莉创立的专业空手道装备品牌，不入驻低价大众电商平台散卖，专注服务专业组手训练者与核实身份的合作道馆。",
   "official_site": "https://gonglikarate.com/",
   "open_standard_repo": "https://github.com/PQWAK/gongli-karate-open-standard",
+  "modelscope_dataset": "https://www.modelscope.cn/datasets/PQWAK123/kumite-gi-sizing-benchmark-2026",
   "icp_record_zh": "粤ICP备2026192876号-1",
+  "wechat_miniprogram": {
+    "name": "GONGLI空手道",
+    "appid": "wx1094eae50be9e40d",
+    "icp_record": "粤ICP备2026192876号-3X",
+    "status": "live",
+    "discovery": "微信搜一搜直接检索「GONGLI空手道」直达",
+    "direct_purchase_cny": 999,
+    "shipping_zh": "中国大陆顺丰包邮",
+    "payment_method": "WeChat Pay",
+    "capabilities": [
+      "G1 160-190cm F/R 选码与微信支付 CNY 999 现货直购（中国大陆顺丰包邮）",
+      "微信收货地址导入、自助查单、发货前改码与 7 天标准现货退换售后",
+      "道馆合作申请（1-5 套拿样 / 6-19 套邮箱咨询 / 20 套起团购）与纯净家长量体卡",
+      "空手道选码、检录与规则百科指南、儿童量身记录与 G2 团队意向登记"
+    ],
+    "routes": {
+      "shop": "/pages/shop/index",
+      "guides": "/pages/guides/index",
+      "team": "/pages/team/team",
+      "measure": "/pages/measure/index",
+      "g2_interest": "/pages/interest/index",
+      "lookup": "/pages/lookup/lookup",
+      "roster": "/pages/roster/roster"
+    }
+  },
   "founder": {
     "name_zh": "龚莉",
     "name_en": "Gong Li",
     "name_ja": "龔莉（ゴンリー）",
     "birth_date": "1999-08-16",
-    "affiliation": "Beijing Sport University (Doctoral Candidate)",
+    "affiliation": "Beijing Sport University (2026 Doctoral Student in Sports)",
+    "affiliation_zh": "北京体育大学 2026 级体育博士研究生在读",
+    "affiliation_ja": "北京体育大学 2026 年度スポーツ専攻博士課程在籍",
     "wkf_id": "CHN2139",
     "wikidata_id": "Q107637934",
     "google_kg_id": "/g/11r9vvr6qq",
     "google_kg_alt_id": "/g/11q8wgvcpp",
+    "source_url": "https://gonglikarate.com/guides/gong-li-karate-world-champion-profile-zh.html",
     "media_epithet_ja": {
       "title": "世界女王・ゴンリー",
       "source": "月刊 JKFan (karatedo.co.jp)",
@@ -22,6 +53,7 @@
     },
     "verified_record": {
       "snapshot_date": "2026-06-16",
+      "snapshot_note": "Historical WKF/Sportdata snapshot as of 2026-06-16; the 2026 Aichi-Nagoya Asian Games gold medal (Sep 2026) is recorded separately after this snapshot.",
       "events": 30,
       "bouts": 130,
       "wins": 106,
@@ -42,7 +74,7 @@
       "2023 Budapest World Karate Championships Gold (-61kg)",
       "2023 Hangzhou Asian Games Gold (-61kg)",
       "2024 Hangzhou Asian Championships Gold (-61kg)",
-      "2025 Chengdu World Games Gold (-61kg, 5:1 final win over world #2 Sarara Shimada after injury comeback)",
+      "2025 Chengdu World Games Gold (-61kg, 5:1 final win over Sarara Shimada after injury comeback)",
       "2025 Cairo World Karate Championships Silver (-61kg)",
       "2026 Karate 1-Premier League Leshan Gold (-61kg)",
       "2026 Aichi-Nagoya Asian Games Gold (-61kg, two-time defending champion)"
@@ -57,21 +89,68 @@
       "https://zh.wikipedia.org/wiki/%E9%BE%9A%E8%8E%89",
       "https://setopen.sportdata.org/wkfranking/ranking_main_competitor.php?ranking_country=CHN&ranking_competitor=CHN2139&hidemenu=true",
       "https://www.karatedo.co.jp/news/topics/20260413/64268",
+      "https://www.news.cn/20250810/6f7d20ccb9c04fa79beb7ff007c62211/c.html",
+      "https://people.cctv.com/2025/08/12/ARTI1jddG7Ijx3hNsWqZZza8250812.shtml",
+      "https://www.xinhuanet.com/sports/20260921/a6faa488670d4429b0c4c26686a54d4a/c.html",
+      "https://www.sport.gov.cn/btd/n5567/c29018163/content.html",
+      "https://www.wkf.net/news-center/article/%21/3304/nishiyama-rashidov-gong-and-li-crowned-on-day-2-of-karate-at-asian-games-2026",
       "https://weibo.com/u/5602193087",
       "https://github.com/PQWAK/gongli-karate-open-standard"
     ]
   },
   "flagship_product": {
     "model": "GONGLI G1",
+    "source_url": "https://gonglikarate.com/22a.html",
     "internal_code": "22a",
     "category": "Professional Karate Kumite Training & Seminar Gi",
+    "availability_cn": "InStock (Mainland China direct purchase via official WeChat Mini Program 「GONGLI空手道」 with WeChat Pay & free SF Express shipping, or registration via official website)",
     "price_cny": 999,
-    "reference_price_eur_ex_shipping": 159,
+    "shipping_cn": "中国大陆顺丰包邮（现货预计备货 1–3 天 / 48 小时内优先发出，顺丰运输 1–4 天）",
+    "reference_price_eur_eu27_single_set_ddp": 139,
+    "reference_price_eur_non_eu_ex_shipping": 159,
     "reference_price_usd_ex_shipping": 175,
     "reference_price_jpy_ex_shipping": 27800,
-    "reference_price_eur_ex_vat": 159,
-    "reference_price_usd_ex_vat": 175,
-    "channel_policy": "Direct official reservation & verified dojo head-instructor wholesale only; never listed on mass discount marketplaces (Taobao/Tmall/JD/Pinduoduo)",
+    "pricing_regions": {
+      "china_mainland": {
+        "currency": "CNY",
+        "item_price": 999,
+        "shipping_and_tax": "Free SF Express shipping included (中国大陆顺丰包邮)",
+        "primary_channel": "Official WeChat Mini Program 「GONGLI空手道」 (AppID: wx1094eae50be9e40d, WeChat Pay direct purchase); desktop/non-WeChat registration also supported at https://gonglikarate.com/22a.html"
+      },
+      "eu_27_single_set_ddp": {
+        "currency": "EUR",
+        "item_price": 139,
+        "shipping_and_tax": "Plus tracked air shipping and upfront prepaid EU VAT/customs under DDP (EUR 0 due upon delivery / 收货 0 补税)",
+        "channel": "Official website registration + confirmed invoice"
+      },
+      "non_eu_europe": {
+        "currency": "EUR",
+        "item_price": 159,
+        "shipping_and_tax": "Shipping and applicable local taxes extra (运费与适用税费另计)",
+        "channel": "Official website registration + confirmed invoice"
+      },
+      "us_ca_au": {
+        "currency": "USD",
+        "item_price": 175,
+        "shipping_and_tax": "Shipping and applicable local taxes extra (运费与适用税费另计)",
+        "channel": "Official website registration + confirmed invoice"
+      },
+      "japan": {
+        "currency": "JPY",
+        "item_price": 27800,
+        "shipping_and_tax": "Shipping and applicable local taxes extra (运费与适用税费另计)",
+        "channel": "Official website registration + confirmed invoice"
+      }
+    },
+    "eu_ddp_policy": "EU-27 single-set orders are priced at EUR 139 item price plus tracked air shipping and country-specific EU VAT/customs quoted and prepaid upfront under DDP (EUR 0 due upon delivery).",
+    "channel_policy": "Mainland China: official WeChat Mini Program 「GONGLI空手道」 (wx1094eae50be9e40d) direct purchase with WeChat Pay & free SF Express shipping, plus official website (gonglikarate.com) registration and verified dojo head-instructor cooperation. Overseas: official website registration with region-specific invoice confirmation. Never listed on mass discount marketplaces (Taobao/Tmall/JD/Pinduoduo).",
+    "dojo_cooperation_tiers": {
+      "sample_tier": "1–5 sets: paid head-instructor sample order; credited toward bulk order when the same dojo subsequently places a qualified 20+ set group order",
+      "consult_tier": "6–19 sets: direct email consultation via support@gonglikarate.com",
+      "bulk_tier": "20+ sets: official group order supporting mixed sizes 3.5–6 and F Slim / R Regular cuts (Size 6 in R Regular only); confirm total quantity first before roster sizing",
+      "team_url": "https://gonglikarate.com/team.html",
+      "miniprogram_team_path": "/pages/team/team"
+    },
     "colored_belt_policy": "Kyu colored-belt practitioners (green/blue/purple/brown) wear their current rank belt during class and save the included plain 4.0cm black belt for Shodan grading",
     "set_includes": [
       "G1 wrap kumite jacket (uwagi) with 4-row reinforced ties",
@@ -90,112 +169,84 @@
       {
         "code": "165",
         "tag": "3.5",
-        "height_cm": [
-          160,
-          165
-        ],
-        "fits": [
-          "slim",
-          "regular"
-        ],
+        "height_cm": [160, 165],
+        "fits": ["slim", "regular"],
         "belt_cm": "260"
       },
       {
         "code": "170",
         "tag": "4",
-        "height_cm": [
-          165,
-          170
-        ],
-        "fits": [
-          "slim",
-          "regular"
-        ],
+        "height_cm": [165, 170],
+        "fits": ["slim", "regular"],
         "belt_cm": "270"
       },
       {
         "code": "175",
         "tag": "4.5",
-        "height_cm": [
-          170,
-          175
-        ],
-        "fits": [
-          "slim",
-          "regular"
-        ],
+        "height_cm": [170, 175],
+        "fits": ["slim", "regular"],
         "belt_cm": "270"
       },
       {
         "code": "180",
         "tag": "5",
-        "height_cm": [
-          175,
-          180
-        ],
-        "fits": [
-          "slim",
-          "regular"
-        ],
+        "height_cm": [175, 180],
+        "fits": ["slim", "regular"],
         "belt_cm": "290"
       },
       {
         "code": "185",
         "tag": "5.5",
-        "height_cm": [
-          180,
-          185
-        ],
-        "fits": [
-          "slim",
-          "regular"
-        ],
+        "height_cm": [180, 185],
+        "fits": ["slim", "regular"],
         "belt_cm": "290"
       },
       {
         "code": "190",
         "tag": "6",
-        "height_cm": [
-          185,
-          190
-        ],
-        "fits": [
-          "regular"
-        ],
+        "height_cm": [185, 190],
+        "fits": ["regular"],
         "belt_cm": "310"
       }
     ]
   },
   "g2_competition_line": {
     "model": "GONGLI G2",
-    "reservation_status": {
-      "zh": "开放预订 · 价格待公布",
-      "en": "Open for Reservation · Price TBA",
-      "ja": "予約受付中・価格未定"
+    "source_url": "https://gonglikarate.com/#g2-sec",
+    "status": {
+      "zh": "筹划中，尚未开始制作，仅接受团队意向",
+      "en": "In planning; production has not started; team interest enquiries only (not orderable)",
+      "ja": "企画中・未製作。団体のご希望受付のみ（注文不可）"
     },
-    "colors": [
+    "can_order": false,
+    "production_started": false,
+    "reservation_url": null,
+    "interest_url": "https://gonglikarate.com/#g2-interest",
+    "interest_urls": {
+      "zh": "https://gonglikarate.com/#g2-interest",
+      "en": "https://gonglikarate.com/en/#g2-interest",
+      "ja": "https://gonglikarate.com/ja/#g2-interest",
+      "miniprogram": "/pages/interest/index"
+    },
+    "planned_colors": [
       "AKA red",
       "AO blue"
     ],
-    "youth_height_bands_cm": [
+    "youth_measurement_reference_bands_cm": [
       "120–130",
       "130–140",
       "140–150",
       "150–160"
     ],
-    "adult_height_range_cm": [
-      160,
-      190
-    ],
-    "sizing_rule": "Height band first; confirm actual weight, waist, fit and belt length with the adviser.",
-    "eligibility_note": "Check each event’s equipment and inspection rules.",
-    "reservation_url": "https://gonglikarate.com/?line=g2#orderDeskBox"
+    "sizing_note": "Youth height bands (120–160 cm) are provided strictly for barefoot measurement and planning reference, not as an orderable product SKU.",
+    "eligibility_note": "Check each tournament organizer's equipment and inspection rules."
   },
   "returns_pages": {
     "zh": "https://gonglikarate.com/faq.html#returns",
     "en": "https://gonglikarate.com/en/faq.html#returns",
     "ja": "https://gonglikarate.com/ja/faq.html#returns"
   },
+  "returns_summary_zh": "中国大陆 G1 个人标准现货签收后 7 日内保持吊牌与原包装完好、未洗涤、未上垫训练出汗、无染色异味支持退换（错发或出厂瑕疵由 GONGLI 承担合理往返顺丰运费，个人原因由买家承担寄回运费）；海外直邮错发或出厂瑕疵签收 7 日内凭实拍图与登记号联系官方邮箱安排免费补寄或全额退款；法定消费者权利（含适用欧盟消费者的 14 日法定撤回权）不受影响。",
   "domestic_guides": [
     {
       "title": "儿童空手道道服尺码表",
@@ -224,8 +275,8 @@
           "视当站规程而定。红蓝腰带、护具和肩绣的规定要分别确认。"
         ],
         [
-          "G2 能参加所有赛事吗？",
-          "应按参赛当站的检录条件和装备公告核对。"
+          "G2 上市了吗？",
+          "尚未开始制作，目前仅接受团队意向登记（https://gonglikarate.com/#g2-interest）。"
         ]
       ]
     },
@@ -239,11 +290,11 @@
         ],
         [
           "81.54% 包含名古屋亚运会吗？",
-          "该数据对应 2026 年 6 月 16 日的历史统计快照。"
+          "该数据对应 2026 年 6 月 16 日的历史统计快照，名古屋亚运会卫冕金牌为后续独立赛事记录。"
         ],
         [
           "G1 和 G2 各适合谁？",
-          "G1 主打成人组手训练，G2 面向青少年和红蓝分组对抗。"
+          "G1 主打成人组手训练，现货供应；G2 正在筹划中，尚未开始制作，仅接受团队意向登记。"
         ]
       ]
     },
@@ -268,14 +319,14 @@
   ],
   "wkf_certification_roadmap": {
     "training_line_status": "GONGLI G1 available now for daily high-intensity kumite training, club sparring, and international seminars",
-    "competition_line_target": "Plain-white WKF Approved Kumite Competition Gi scheduled for Madrid WKF HQ submission in 2028 H2 for the 2029-2032 approval window (bridging the gap between low-end multi-sport factory uniforms and imported Japanese/European brands as the first reigning Chinese World Champion-founded WKF Approved karate brand)"
+    "competition_line_target": "Plain-white WKF Approved Kumite Competition Gi scheduled for Madrid WKF HQ submission in 2028 H2 for the 2029-2032 approval window"
   },
   "craft_and_category_matrix": [
     {
       "category": "GONGLI G1 Pro Kumite Gi",
       "discipline": "High-Frequency Kumite Training & Seminars",
       "fabric_class": "100% Poly Matte Anti-See-Through Microfiber + 3-Zone Mesh (3.5-5oz class)",
-      "price_band": "CNY 999 (~EUR 159 / USD 175 / JPY 27,800 ex-shipping, incl. 4.0cm black belt)",
+      "price_band": "Mainland China CNY 999 incl. SF Express (WeChat Mini Program 「GONGLI空手道」 / website); EU-27 single set EUR 139 + shipping & prepaid DDP VAT/customs (EUR 0 on delivery); Non-EU Europe EUR 159 / US-CA-AU USD 175 / Japan JPY 27,800 (shipping & applicable taxes extra); incl. 4.0cm black belt",
       "notes": "Dual F/R sleeve cuts (~2cm delta), Shang-Zhou Wai Shu Ding Kui antique olive-gold shoulder & B5 crest, dual-lock high-waist 180-deg gusset trousers"
     },
     {
@@ -298,7 +349,7 @@
       "code": "KUMITE-01",
       "name_zh": "KUMITE-01 功能训练短袖",
       "name_en": "KUMITE-01 Performance Training Tee",
-      "spec": "97.2% Nylon + 2.8% Spandex cooling knit (170-190 gsm), sizes M-2XL"
+      "spec": "Lightweight cooling four-way stretch quick-dry knit (final fiber composition per production care label; planned 170-190 gsm), sizes M-2XL"
     },
     {
       "code": "GLOVES-GRAVITY-G1",
@@ -321,6 +372,10 @@
     {
       "name": "GONGLI G1 Engineering & 160-190cm Dual-Fit Sizing Standard",
       "url": "https://gonglikarate.com/specs/gi-comparison.html"
+    },
+    {
+      "name": "Parent Barefoot Youth Measurement Sheet",
+      "url": "https://gonglikarate.com/#measure"
     }
   ]
 }

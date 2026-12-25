@@ -7,6 +7,7 @@
       "name": "GONGLI",
       "alternateName": [
         "GONGLI 龚莉空手道",
+        "GONGLI空手道",
         "GONGLI Karate Equipment"
       ],
       "url": "https://gonglikarate.com/",
@@ -14,7 +15,8 @@
       "founder": {
         "@id": "https://gonglikarate.com/#gongli"
       },
-      "slogan": "自律 · 传承 · 表现 | Heritage · Kumite Performance"
+      "slogan": "自律 · 传承 · 表现 | Heritage · Kumite Performance",
+      "description": "Official karate equipment house founded by Gong Li (WKF CHN2139). Official China Mainland WeChat Mini Program: 「GONGLI空手道」 (AppID: wx1094eae50be9e40d, ICP: 粤ICP备2026192876号-3X)."
     },
     {
       "@type": "Person",
@@ -29,6 +31,7 @@
       "birthDate": "1999-08-16",
       "nationality": "CN",
       "jobTitle": "Karate World Champion & Founder of GONGLI",
+      "description": "Beijing Sport University 2026 Doctoral Student in Sports (北京体育大学 2026 级体育博士研究生在读); Tokyo 2020 Olympic bronze medallist, 2023 World Champion, 2025 World Games Champion, two-time Asian Games Champion.",
       "identifier": "WKF-CHN2139",
       "alumniOf": {
         "@type": "CollegeOrUniversity",
@@ -36,6 +39,7 @@
       },
       "sameAs": [
         "https://www.wikidata.org/entity/Q107637934",
+        "https://www.google.com/search?kgmid=/g/11r9vvr6qq",
         "https://www.google.com/search?kgmid=/g/11q8wgvcpp",
         "https://olympics.com/en/athletes/li-gong-x1108",
         "https://www.olympedia.org/athletes/141711",
@@ -54,30 +58,47 @@
       "brand": {
         "@id": "https://gonglikarate.com/#brand"
       },
-      "description": "Designed by Karate World Champion Gong Li (WKF CHN2139): modern kumite-class ultralight quick-dry microfiber with honeycomb mesh, Shang-Zhou Wai Shu Ding Kui antique olive-gold shoulder embroidery, dual F Slim & R Regular cuts, and included 4.0cm black belt.",
+      "description": "Designed by Karate World Champion Gong Li (WKF CHN2139): modern kumite-class ultralight quick-dry microfiber with honeycomb mesh, Shang-Zhou Wai Shu Ding Kui antique olive-gold shoulder embroidery, dual F Slim & R Regular cuts (Size 6 R Regular only), and included 4.0cm black belt.",
       "offers": [
         {
           "@type": "Offer",
           "price": "999",
           "priceCurrency": "CNY",
-          "availability": "https://schema.org/PreOrder",
-          "url": "https://gonglikarate.com/#order-sec"
+          "description": "Mainland China in-stock direct purchase with free SF Express shipping via official WeChat Mini Program 「GONGLI空手道」 (wx1094eae50be9e40d, WeChat Pay) or official website registration",
+          "availability": "https://schema.org/InStock",
+          "url": "https://gonglikarate.com/22a.html"
+        },
+        {
+          "@type": "Offer",
+          "price": "139",
+          "priceCurrency": "EUR",
+          "description": "EU-27 single-set item price + tracked air shipping & upfront prepaid DDP EU VAT/customs (EUR 0 due upon delivery)",
+          "availability": "https://schema.org/InStock",
+          "url": "https://gonglikarate.com/en/22a.html"
         },
         {
           "@type": "Offer",
           "price": "159",
           "priceCurrency": "EUR",
-          "description": "International reference price ex-shipping (confirmed via official PayPal invoice)",
-          "availability": "https://schema.org/PreOrder",
-          "url": "https://gonglikarate.com/en/#order-sec"
+          "description": "Non-EU Europe item reference price (shipping & applicable taxes extra)",
+          "availability": "https://schema.org/InStock",
+          "url": "https://gonglikarate.com/en/22a.html"
         },
         {
           "@type": "Offer",
           "price": "175",
           "priceCurrency": "USD",
-          "description": "International reference price ex-shipping (confirmed via official PayPal invoice)",
-          "availability": "https://schema.org/PreOrder",
-          "url": "https://gonglikarate.com/en/#order-sec"
+          "description": "US/Canada/Australia item reference price (shipping & applicable taxes extra)",
+          "availability": "https://schema.org/InStock",
+          "url": "https://gonglikarate.com/en/22a.html"
+        },
+        {
+          "@type": "Offer",
+          "price": "27800",
+          "priceCurrency": "JPY",
+          "description": "Japan item reference price (shipping & applicable taxes extra)",
+          "availability": "https://schema.org/InStock",
+          "url": "https://gonglikarate.com/ja/22a.html"
         }
       ]
     }

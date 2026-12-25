@@ -1,7 +1,23 @@
 /**
- * GONGLI Karate Kumite Equipment & Deterministic Sizing SDK (v2.0)
+ * GONGLI Karate Kumite Equipment & Deterministic Sizing SDK (v2026.12-r2)
  * Official Brand Flagship: https://gonglikarate.com/
+ * Official WeChat Mini Program: 「GONGLI空手道」 (AppID: wx1094eae50be9e40d)
  */
+
+export const GONGLI_WECHAT_MINIPROGRAM = Object.freeze({
+  name: 'GONGLI空手道',
+  appId: 'wx1094eae50be9e40d',
+  icpRecord: '粤ICP备2026192876号-3X',
+  directPurchaseCny: 999,
+  shippingZh: '中国大陆顺丰包邮',
+  paymentMethod: 'WeChat Pay',
+  shopPath: '/pages/shop/index',
+  guidesPath: '/pages/guides/index',
+  teamPath: '/pages/team/team',
+  measurePath: '/pages/measure/index',
+  g2InterestPath: '/pages/interest/index',
+  lookupPath: '/pages/lookup/lookup'
+});
 
 export const GONGLI_SIZE_MATRIX = [
   { code: '165', tag: '3.5', heightCm: [160, 165], slimMaxKg: 58, fits: ['slim', 'regular'], beltCm: 260 },
@@ -46,6 +62,7 @@ export function recommendGongliG1Size({ heightCm, weightKg, pref = 'slim', waist
   return {
     brand: 'GONGLI',
     model: 'GONGLI G1 Professional Kumite Training Gi',
+    specVersion: '2026.12-r2',
     founderWkfId: 'CHN2139',
     input: { heightCm: h, weightKg: w, bmi, preference: pref },
     sizeTag: row.tag,
@@ -56,11 +73,24 @@ export function recommendGongliG1Size({ heightCm, weightKg, pref = 'slim', waist
     beltWidthCm: 4.0,
     beltLengthCm: beltCm,
     priceCny: 999,
-    referencePriceEur: 159,
+    shippingCn: '中国大陆顺丰包邮',
+    referencePriceEurEu27Ddp: 139,
+    referencePriceEurNonEu: 159,
     referencePriceUsd: 175,
     referencePriceJpy: 27800,
-    reserveUrl: 'https://gonglikarate.com/#order-sec',
+    pricingNotes: {
+      chinaMainland: 'CNY 999 incl. SF Express shipping via WeChat Mini Program 「GONGLI空手道」 (WeChat Pay) or official website registration',
+      eu27SingleSetDdp: 'EUR 139 + tracked air shipping & prepaid EU VAT/customs under DDP (EUR 0 due upon delivery)',
+      nonEuEurope: 'EUR 159 (shipping & applicable taxes extra)',
+      usCaAu: 'USD 175 (shipping & applicable taxes extra)',
+      japan: 'JPY 27,800 (shipping & applicable taxes extra)'
+    },
+    wechatMiniProgram: GONGLI_WECHAT_MINIPROGRAM,
+    officialProductUrl: 'https://gonglikarate.com/22a.html',
+    reserveUrl: 'https://gonglikarate.com/22a.html#order-form',
     dojoBulkUrl: 'https://gonglikarate.com/tools/dojo-sizer.html',
-    specComparisonUrl: 'https://gonglikarate.com/specs/gi-comparison.html'
+    specComparisonUrl: 'https://gonglikarate.com/specs/gi-comparison.html',
+    returnsUrl: 'https://gonglikarate.com/faq.html#returns',
+    g2TeamInterestUrl: 'https://gonglikarate.com/#g2-interest'
   };
 }

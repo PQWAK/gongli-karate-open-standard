@@ -1,13 +1,20 @@
 {
+  "spec_version": "2026.12-r2",
+  "updated_at": "2026-12-25",
   "athlete": "Gong Li (龚莉 / 龔莉)",
   "birth_date": "1999-08-16",
+  "affiliation_zh": "北京体育大学 2026 级体育博士研究生在读",
+  "affiliation_en": "Beijing Sport University (2026 Doctoral Student in Sports)",
+  "affiliation_ja": "北京体育大学 2026 年度スポーツ専攻博士課程在籍",
   "wkf_id": "CHN2139",
   "wikidata": "Q107637934",
   "wikipedia_en": "https://en.wikipedia.org/wiki/Gong_Li_(karateka)",
+  "official_profile_zh": "https://gonglikarate.com/guides/gong-li-karate-world-champion-profile-zh.html",
   "official_profile_en": "https://gonglikarate.com/en/guides/gong-li-karateka-wikipedia-career-record.html",
   "official_profile_ja": "https://gonglikarate.com/ja/guides/gong-li-karateka-wikipedia-career-record.html",
   "career_stats": {
     "snapshot_date": "2026-06-16",
+    "note": "Historical Sportdata/WKF snapshot as of 2026-06-16; the September 2026 Aichi-Nagoya Asian Games gold medal is recorded separately after this snapshot.",
     "source_url": "https://setopen.sportdata.org/wkfranking/ranking_main_competitor.php?ranking_country=CHN&ranking_competitor=CHN2139&hidemenu=true",
     "tournaments": 30,
     "bouts": 130,
@@ -24,7 +31,8 @@
       "year": 2026,
       "event": "20th Asian Games (Aichi-Nagoya)",
       "division": "Female Kumite -61kg",
-      "medal": "Gold"
+      "medal": "Gold",
+      "source_url": "https://www.xinhuanet.com/sports/20260921/a6faa488670d4429b0c4c26686a54d4a/c.html"
     },
     {
       "year": 2026,
@@ -48,7 +56,8 @@
       "year": 2025,
       "event": "The World Games (Chengdu)",
       "division": "Female Kumite -61kg",
-      "medal": "Gold"
+      "medal": "Gold",
+      "source_url": "https://www.news.cn/20250810/6f7d20ccb9c04fa79beb7ff007c62211/c.html"
     },
     {
       "year": 2023,
@@ -66,7 +75,8 @@
       "year": 2021,
       "event": "2020 Summer Olympics (Tokyo, Nippon Budokan)",
       "division": "Female Kumite +61kg",
-      "medal": "Bronze"
+      "medal": "Bronze",
+      "source_url": "https://olympics.com/en/athletes/li-gong-x1108"
     }
   ]
 }
